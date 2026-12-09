@@ -1,12 +1,13 @@
 {
-  "name": "Quản lý CLB",
-  "short_name": "QL CLB",
-  "description": "Ứng dụng Quản lý CLB Taekwondo",
+  "name": "CLB_00367",
+  "short_name": "CLB_00367",
+  "description": "Hệ thống quản lý võ sinh & CLB",
   "start_url": "./index.html",
+  "scope": "./",
   "display": "standalone",
+  "background_color": "#0e3b7a",
+  "theme_color": "#0e3b7a",
   "orientation": "portrait",
-  "background_color": "#ffffff",
-  "theme_color": "#ffffff",
   "icons": [
     {
       "src": "logo.png",
